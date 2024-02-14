@@ -27,7 +27,7 @@
     palworld_dedicated_server_settings:
       PUBLIC_IP: "<Insert public Internet IP of Palworld server here>"
       SERVER_NAME: "<Insert server name here>"
-      SERVER_PASSWORD: "<Insert server password here, or leave blank for no password"
+      SERVER_PASSWORD: "<Insert server password here, or leave blank for no password>"
       COMMUNITY_SERVER: false  # Or set to `true` if this will be a community server.
       # Set any additional Palworld server settings here. Same variable names as `default.env`.
     ```
