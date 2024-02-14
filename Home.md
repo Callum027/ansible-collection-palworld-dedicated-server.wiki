@@ -1,6 +1,10 @@
 ## Getting Started
 
 1. Install Ansible on your system (refer to [Installing Ansible](https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html)).
+1. Install the Ansible collection.
+    ```bash
+    ansible-galaxy collection install callum027.palworld_dedicated_server
+    ```
 1. Create an arbitrary folder that contains your Ansible inventory, e.g. `/home/user/ansible`.
 1. In `/home/user/ansible`, create an `inventory` folder.
 1. Create a file in `inventory` called `hosts.yml`, and define the host you want to configure as a member of the `palworld` group.
